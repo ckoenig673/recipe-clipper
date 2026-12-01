@@ -25,9 +25,9 @@ click==8.5.1
     #   uvicorn
 ctranslate2==4.9.0
     # via faster-whisper
-fastapi==0.162.5
+fastapi==0.165.0
     # via -r requirements.in
-faster-whisper==1.1.1
+faster-whisper==1.2.1
     # via -r requirements.in
 filelock==4.2.10
     # via huggingface-hub
@@ -76,7 +76,7 @@ pyyaml==6.0.3
     # via
     #   ctranslate2
     #   huggingface-hub
-requests==2.33.0
+requests==2.34.2
     # via -r requirements.in
 starlette==1.10.0
     # via fastapi
@@ -107,5 +107,5 @@ typing-inspection==0.4.5
     #   pydantic
 urllib3==2.8.0
     # via requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via -r requirements.in
