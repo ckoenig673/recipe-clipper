@@ -29,7 +29,7 @@ fastapi==0.162.5
     # via -r requirements.in
 faster-whisper==1.1.1
     # via -r requirements.in
-filelock==4.2.10
+filelock==4.3.0
     # via huggingface-hub
 flatbuffers==25.12.19
     # via onnxruntime
